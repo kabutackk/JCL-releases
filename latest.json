@@ -1,10 +1,10 @@
 {
-  "version": "0.2.5",
-  "notes": "修复了游戏设置同步里「云」和「主手」不生效的问题\r\n\r\n- 之前在启动器把云设为关闭，进游戏却仍是高品质，现在会按设置生效；主手设置同样修复\r\n- 「游戏设置与按键」卡片顶部新增常驻提示，说明哪些情况下设置会被模组覆盖\r\n- 切换语言后该页面的选项文字没有跟着变化，已修复\r\n- 补齐该页面的繁体中文文案\r\n\r\n启动器内可直接完成更新，配置与游戏数据不受影响。",
-  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.5/JCL.exe",
+  "version": "0.2.6",
+  "notes": "多个实例同时下载不再互相踩踏，下载失败后可以直接重试\r\n\r\n- 同时安装多个实例时，它们共用的资源文件会被反复抢写，导致下载失败或校验不通过。现在同一个文件同一时刻只由一个任务下载，其余任务直接复用已下好的成果，安装速度和成功率都明显好转\r\n- 下载失败的任务不再自动消失，会一直留在任务管理页，直到你手动关闭\r\n- 任务管理页的失败卡片新增「重试」按钮，一键按原参数重新安装；已经下好的文件会自动跳过，不会从头再下一遍\r\n- 关闭启动器后，未完成的安装和失败的安装都会保留记录，下次启动会询问是否继续\r\n- 退出启动器时日志里反复出现的「程序主时钟出错」已修复\r\n\r\n启动器内可直接完成更新，配置与游戏数据不受影响。",
+  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.6/JCL.exe",
   "mirrors": [
-    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.5.exe"
+    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.6.exe"
   ],
-  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.5",
-  "sha256": "096d2bb5e2f11fd505be9957d698cfc8088bcbb584036b759c79b1c11c7238e8"
+  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.6",
+  "sha256": "b6e3c488a30d608087a48db8436215ae184ec58fb367bd12d82a564ab833cb80"
 }
