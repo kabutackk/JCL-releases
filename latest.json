@@ -1,10 +1,10 @@
 {
-  "version": "0.2.6",
-  "notes": "多个实例同时下载不再互相踩踏，下载失败后可以直接重试\r\n\r\n- 同时安装多个实例时，它们共用的资源文件会被反复抢写，导致下载失败或校验不通过。现在同一个文件同一时刻只由一个任务下载，其余任务直接复用已下好的成果，安装速度和成功率都明显好转\r\n- 下载失败的任务不再自动消失，会一直留在任务管理页，直到你手动关闭\r\n- 任务管理页的失败卡片新增「重试」按钮，一键按原参数重新安装；已经下好的文件会自动跳过，不会从头再下一遍\r\n- 关闭启动器后，未完成的安装和失败的安装都会保留记录，下次启动会询问是否继续\r\n- 退出启动器时日志里反复出现的「程序主时钟出错」已修复\r\n\r\n启动器内可直接完成更新，配置与游戏数据不受影响。",
-  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.6/JCL.exe",
+  "version": "0.2.7",
+  "notes": "修复了游戏设置同步里一批「启动器显示的数字和游戏里对不上」的问题\r\n\r\n- 鼠标灵敏度、滚轮灵敏度现在和游戏里的数值完全一致，不会再出现设置 29 进游戏变成 57 的情况\r\n- 视场角效果、黑暗脉冲效果、各个百分比设置项，启动器里显示多少，游戏里就是多少，不会再少 1%\r\n- 帧率上限、界面缩放、聊天通知时长这几项的可选范围与游戏对齐，不会再写出游戏不认的值\r\n- 「每次启动都覆盖」和「同时同步 OptiFine 设置」在总开关关闭时会变为不可点，避免误以为它们还能单独生效",
+  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.7/JCL.exe",
   "mirrors": [
-    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.6.exe"
+    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.7.exe"
   ],
-  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.6",
-  "sha256": "b6e3c488a30d608087a48db8436215ae184ec58fb367bd12d82a564ab833cb80"
+  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.7",
+  "sha256": "81065b06cfe61862e358146c190083ee410411e01c42d23fba4559e94d58945a"
 }
