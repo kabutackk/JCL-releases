@@ -1,10 +1,10 @@
 {
-  "version": "0.2.8",
-  "notes": "3D 皮肤预览的拖动方向修正\r\n\r\n- 模型转到背面时上下拖动不再反向，任何角度下往下拖都是往前点头",
-  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.8/JCL.exe",
+  "version": "0.2.9",
+  "notes": "清理游戏设置同步里两个不起作用的开关\r\n\r\n- 移除「同时同步 OptiFine 设置」，在此之前它勾选与否都没有任何效果\r\n\r\n- 设置-启动页的「游戏设置同步」卡片现在只剩总开关、覆盖策略和编辑入口",
+  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.9/JCL.exe",
   "mirrors": [
-    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.8.exe"
+    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.9.exe"
   ],
-  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.8",
-  "sha256": "212ead61c1263450262f876610e2809924093e66eb5461a224d99fd4f21c903d"
+  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.9",
+  "sha256": "4227e0b30fa51e87f0bf90aa40c8aa557b19bbe3d967ea128b0b4602e7b09e85"
 }
