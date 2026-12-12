@@ -1,10 +1,10 @@
 {
-  "version": "0.2.10",
-  "notes": "JCL 0.2.10\n\n启动器内可直接完成更新，配置与游戏数据不受影响。",
-  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.10/JCL.exe",
+  "version": "0.3.0",
+  "notes": "feat(v0.3.0): 新建实例资源预设、Mod 配置管理、日志上传 mclo.gs、启动预检、存档还原及设置同步完善\r\n\r\n【重点新功能】\r\n- 新建实例「常用资源预设」：支持在下载安装页关联收藏夹合集，实例安装完成后自动按目标 MC 版本与加载器匹配兼容的 Mod、资源包、光影包并补齐前置依赖；纯原版自动跳过 Mod；缺少兼容前置或无匹配版本时弹窗汇总具体项目与需求方\r\n- 实例内「Mod 配置」管理与跨文件全文搜：侧边栏「游戏资源」新增入口，扫描 config 与 defaultconfigs 目录并支持跨文件全文检索（含行号与摘要预览）；提供「可视化表单」（支持开关、下拉枚举、Range 滑块与输入框，原位区间写回 100% 保留注释/空行/数组，值还原后清除修改计数）与「原始文本」（Ctrl+S 保存、JSON 校验格式化、跳至命中行），保存前自动留存 .bak 备份\r\n- 日志一键上传 mclo.gs：实时日志页工具栏、手动拖拽分析弹窗与自动崩溃弹窗（「导出错误报告」可选本地 .zip 或云端上传）支持本地脱敏（AccessToken 与用户名路径打码）及超限尾部保留裁剪后直传 mclo.gs 并复制链接\r\n- 启动前本地 Mod 秒级预检：可在「设置 → 启动设置」开关，拉起游戏前只读扫描启用中 mods/*.jar 元数据（展开 Jar-in-Jar 并排除内置运行环境 ID 防误报），发现重复 Mod 或缺失必需前置时拦截提示并支持直达 Mod 管理\r\n- 存档备份「可视化一键还原」：存档卡片与快捷操作/空状态页新增还原入口，支持从自动/手动备份或本地 .zip 还原（校验 level.dat、兼容单层嵌套压缩包），覆盖前自动生成 pre-restore 保底快照；快捷操作与空状态按钮改为自适应折行布局\r\n\r\n【功能优化与 Bug 修复】\r\n- 游戏设置与按键同步：跳过实例/版本专属键避免覆盖单实例材质包与汉化包，新增从已有实例一键导入/合并、关键词搜索与按键冲突高亮、单实例独立禁用同步开关，并修复修改回退原值后仍提示未保存的问题\r\n- 键位绑定与导出优化：支持鼠标按键与 OemPipe 按键捕获，修复输入法干扰与聚焦丢失；修复整合包导出遗漏排除 JCL/SavesBackup 与 JCL/ImgCache 的问题\r\n- 存档备份与预设稳定性：启动前存档自动备份切换 Fastest 压缩并增设备份目录入口；修复后台跨线程 Abort 误判导致预设跳过下载及任务管理卡片未销毁的缺陷",
+  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.3.0/JCL.exe",
   "mirrors": [
-    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.10.exe"
+    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.3.0.exe"
   ],
-  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.10",
-  "sha256": "f97a8e74e3ae5e417d34a844e7cd05252d745d4ee69a7a158fde128d187d4510"
+  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.3.0",
+  "sha256": "c5d59b4382f2948cf749c520cc66d7fcfd43ecd2b36c8438b71899c298b5635c"
 }
