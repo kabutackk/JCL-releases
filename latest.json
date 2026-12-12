@@ -1,10 +1,10 @@
 {
-  "version": "0.2.9",
-  "notes": "清理游戏设置同步里两个不起作用的开关\r\n\r\n- 移除「同时同步 OptiFine 设置」，在此之前它勾选与否都没有任何效果\r\n\r\n- 设置-启动页的「游戏设置同步」卡片现在只剩总开关、覆盖策略和编辑入口",
-  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.9/JCL.exe",
+  "version": "0.2.10",
+  "notes": "JCL 0.2.10\n\n启动器内可直接完成更新，配置与游戏数据不受影响。",
+  "url": "https://github.com/kabutackk/JCL-releases/releases/download/v0.2.10/JCL.exe",
   "mirrors": [
-    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.9.exe"
+    "https://mp-66889e3b-df55-4bc6-87b3-f1c34ef5ce56.cdn.bspapp.com/minecraft/JCL-0.2.10.exe"
   ],
-  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.9",
-  "sha256": "4227e0b30fa51e87f0bf90aa40c8aa557b19bbe3d967ea128b0b4602e7b09e85"
+  "page": "https://github.com/kabutackk/JCL-releases/releases/tag/v0.2.10",
+  "sha256": "f97a8e74e3ae5e417d34a844e7cd05252d745d4ee69a7a158fde128d187d4510"
 }
